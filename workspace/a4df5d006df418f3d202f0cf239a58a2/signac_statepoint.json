@@ -1,0 +1,1 @@
+{"bench": {"case": "2d_l11_b4"}, "amr": {"max_refine": 11, "bx": 4, "min_refine": 3}, "simulation": {"nstepmax": 50}, "launch": {"omp_threads": 8, "time": "00:10:00"}}
